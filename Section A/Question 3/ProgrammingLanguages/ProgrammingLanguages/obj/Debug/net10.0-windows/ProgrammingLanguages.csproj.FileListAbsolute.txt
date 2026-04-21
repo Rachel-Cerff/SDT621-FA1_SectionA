@@ -1,0 +1,16 @@
+C:\Users\rache\Documents\Class Stuff\SDT621\Assignments\FA 1 28-04\Section A\Question 3\ProgrammingLanguages\ProgrammingLanguages\bin\Debug\net10.0-windows\ProgrammingLanguages.exe
+C:\Users\rache\Documents\Class Stuff\SDT621\Assignments\FA 1 28-04\Section A\Question 3\ProgrammingLanguages\ProgrammingLanguages\bin\Debug\net10.0-windows\ProgrammingLanguages.deps.json
+C:\Users\rache\Documents\Class Stuff\SDT621\Assignments\FA 1 28-04\Section A\Question 3\ProgrammingLanguages\ProgrammingLanguages\bin\Debug\net10.0-windows\ProgrammingLanguages.runtimeconfig.json
+C:\Users\rache\Documents\Class Stuff\SDT621\Assignments\FA 1 28-04\Section A\Question 3\ProgrammingLanguages\ProgrammingLanguages\bin\Debug\net10.0-windows\ProgrammingLanguages.dll
+C:\Users\rache\Documents\Class Stuff\SDT621\Assignments\FA 1 28-04\Section A\Question 3\ProgrammingLanguages\ProgrammingLanguages\bin\Debug\net10.0-windows\ProgrammingLanguages.pdb
+C:\Users\rache\Documents\Class Stuff\SDT621\Assignments\FA 1 28-04\Section A\Question 3\ProgrammingLanguages\ProgrammingLanguages\obj\Debug\net10.0-windows\ProgrammingLanguages.Form1.resources
+C:\Users\rache\Documents\Class Stuff\SDT621\Assignments\FA 1 28-04\Section A\Question 3\ProgrammingLanguages\ProgrammingLanguages\obj\Debug\net10.0-windows\ProgrammingLanguages.csproj.GenerateResource.cache
+C:\Users\rache\Documents\Class Stuff\SDT621\Assignments\FA 1 28-04\Section A\Question 3\ProgrammingLanguages\ProgrammingLanguages\obj\Debug\net10.0-windows\ProgrammingLanguages.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rache\Documents\Class Stuff\SDT621\Assignments\FA 1 28-04\Section A\Question 3\ProgrammingLanguages\ProgrammingLanguages\obj\Debug\net10.0-windows\ProgrammingLanguages.AssemblyInfoInputs.cache
+C:\Users\rache\Documents\Class Stuff\SDT621\Assignments\FA 1 28-04\Section A\Question 3\ProgrammingLanguages\ProgrammingLanguages\obj\Debug\net10.0-windows\ProgrammingLanguages.AssemblyInfo.cs
+C:\Users\rache\Documents\Class Stuff\SDT621\Assignments\FA 1 28-04\Section A\Question 3\ProgrammingLanguages\ProgrammingLanguages\obj\Debug\net10.0-windows\ProgrammingLanguages.csproj.CoreCompileInputs.cache
+C:\Users\rache\Documents\Class Stuff\SDT621\Assignments\FA 1 28-04\Section A\Question 3\ProgrammingLanguages\ProgrammingLanguages\obj\Debug\net10.0-windows\ProgrammingLanguages.dll
+C:\Users\rache\Documents\Class Stuff\SDT621\Assignments\FA 1 28-04\Section A\Question 3\ProgrammingLanguages\ProgrammingLanguages\obj\Debug\net10.0-windows\refint\ProgrammingLanguages.dll
+C:\Users\rache\Documents\Class Stuff\SDT621\Assignments\FA 1 28-04\Section A\Question 3\ProgrammingLanguages\ProgrammingLanguages\obj\Debug\net10.0-windows\ProgrammingLanguages.pdb
+C:\Users\rache\Documents\Class Stuff\SDT621\Assignments\FA 1 28-04\Section A\Question 3\ProgrammingLanguages\ProgrammingLanguages\obj\Debug\net10.0-windows\ProgrammingLanguages.genruntimeconfig.cache
+C:\Users\rache\Documents\Class Stuff\SDT621\Assignments\FA 1 28-04\Section A\Question 3\ProgrammingLanguages\ProgrammingLanguages\obj\Debug\net10.0-windows\ref\ProgrammingLanguages.dll
